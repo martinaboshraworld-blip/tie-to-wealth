@@ -213,7 +213,9 @@
             <h2 class="section-head__title">The blueprint, <em>one video at a time.</em></h2>
         </div>
 
-        <div class="video-grid video-grid--two">
+        <!-- Videos auto-load from YouTube RSS feed once YT_CHANNEL_ID is set in script.js.
+             Until then, the two static cards below render as fallback. -->
+        <div class="video-grid video-grid--two" id="videoGrid">
 
             <article class="video-card" data-video-id="fkGdYvRA60E">
                 <button class="video-card__media" aria-label="Play video: God Made Solomon Rich Without Him Asking">
@@ -276,7 +278,7 @@
                 Get the breakdown <em>before</em> the next video drops.
             </h2>
             <p class="signup__body">
-                One email a week. The verse, the principle, the application. No fluff, no guilt, no prosperity-gospel nonsense. Unsubscribe whenever.
+                Sign up and get <strong>The Tie To Wealth Starter Blueprint</strong> &mdash; the 3 biblical principles every Christian needs before they build wealth, plus the verse-by-verse breakdown of where the office got it wrong. Then one email a week with the next breakdown.
             </p>
         </div>
 
@@ -299,6 +301,13 @@
                 </button>
             </div>
             <p class="signup__note" id="signupNote">We respect your inbox. Scripture-led only.</p>
+            <div class="signup__success" id="signupSuccess" hidden>
+                <a href="blueprint.html" target="_blank" rel="noopener" class="btn btn--primary">
+                    Download your blueprint
+                    <svg class="btn__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14M5 12l7 7 7-7"/></svg>
+                </a>
+                <p class="signup__success-note">Bookmark it. Print it. Apply it. Your first email arrives within 48 hours.</p>
+            </div>
         </form>
     </div>
 </section>
@@ -343,6 +352,10 @@
             <a href="https://www.youtube.com/@TieToWealth" target="_blank" rel="noopener" aria-label="YouTube">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
                 <span>@TieToWealth</span>
+            </a>
+            <a href="mailto:tietowealth@gmail.com?subject=Brand%20collaboration%20%E2%80%94%20Tie%20To%20Wealth" aria-label="Email Tie To Wealth">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span>tietowealth@gmail.com</span>
             </a>
         </div>
 

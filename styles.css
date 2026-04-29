@@ -910,6 +910,25 @@ a { color: inherit; text-decoration: none; }
 .signup__note.is-success { color: var(--orange); font-weight: 600; }
 .signup__note.is-error { color: #ff6b6b; }
 
+.signup__success {
+    margin-top: 22px;
+    padding: 24px;
+    background: linear-gradient(180deg, rgba(245,130,10,0.08) 0%, rgba(245,130,10,0.02) 100%);
+    border: 1px solid rgba(245,130,10,0.35);
+    text-align: center;
+    animation: fadeUp 500ms var(--ease) both;
+}
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.signup__success-note {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--text-mute);
+    font-style: italic;
+}
+
 /* =========================================================
    CLOSING
    ========================================================= */

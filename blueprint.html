@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0A0A" />
+
+    <title>The Tie To Wealth Starter Blueprint</title>
+    <meta name="description" content="The 3 biblical principles every Christian needs before they build wealth — distilled from the patriarchs the office never told you about." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <style>
+        /* Blueprint-specific layout — long-form readable + print-friendly */
+        .bp {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 80px 24px 120px;
+            color: var(--text);
+        }
+        .bp__cover {
+            text-align: center;
+            padding: 80px 0 60px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 56px;
+            position: relative;
+        }
+        .bp__cover::before {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 60px;
+            background: linear-gradient(180deg, var(--blue) 0%, var(--blue) 25%, var(--orange) 25%, var(--orange) 100%);
+        }
+        .bp__kicker {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.24em;
+            color: var(--orange);
+            text-transform: uppercase;
+            margin-top: 20px;
+            margin-bottom: 24px;
+        }
+        .bp__title {
+            font-family: 'Anton', sans-serif;
+            font-weight: 400;
+            font-size: clamp(40px, 6vw, 72px);
+            line-height: 0.96;
+            letter-spacing: -0.005em;
+            text-transform: uppercase;
+            margin: 0 0 20px;
+        }
+        .bp__title em {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--orange);
+            text-transform: none;
+            letter-spacing: 0;
+        }
+        .bp__subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 20px;
+            color: var(--blue-soft);
+            margin: 0 0 28px;
+        }
+        .bp__byline {
+            font-size: 13px;
+            color: var(--text-faint);
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+
+        .bp h2 {
+            font-family: 'Anton', sans-serif;
+            font-weight: 400;
+            font-size: clamp(28px, 3.4vw, 40px);
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: -0.005em;
+            margin: 64px 0 8px;
+            color: var(--text);
+        }
+        .bp h2 em {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--orange);
+            text-transform: none;
+            letter-spacing: 0;
+        }
+        .bp h2 + .bp__verse {
+            margin-top: 0;
+        }
+        .bp h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--text);
+            margin: 32px 0 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+        .bp p {
+            font-size: 16px;
+            line-height: 1.75;
+            color: var(--text-mute);
+            margin: 0 0 18px;
+        }
+        .bp p strong { color: var(--text); }
+
+        .bp__verse {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 14px;
+            color: var(--blue-soft);
+            letter-spacing: 0.04em;
+            margin: 0 0 24px;
+            display: block;
+        }
+
+        .bp__pull {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: clamp(20px, 2.4vw, 26px);
+            line-height: 1.4;
+            color: var(--text);
+            margin: 36px 0;
+            padding: 0 0 0 24px;
+            border-left: 3px solid var(--orange);
+        }
+
+        .bp__principle {
+            margin: 56px 0;
+            padding: 32px;
+            border: 1px solid var(--line);
+            background: linear-gradient(180deg, rgba(255,255,255,0.015) 0%, transparent 100%);
+        }
+        .bp__principle-num {
+            font-family: 'Anton', sans-serif;
+            font-size: 14px;
+            letter-spacing: 0.24em;
+            color: var(--orange);
+            margin: 0 0 8px;
+        }
+        .bp__principle h2 {
+            margin: 0 0 12px;
+            font-size: clamp(26px, 3vw, 36px);
+        }
+        .bp__principle .bp__verse {
+            margin-bottom: 20px;
+        }
+        .bp__principle p:last-child { margin-bottom: 0; }
+
+        .bp__action {
+            margin-top: 18px;
+            padding: 16px 18px;
+            background: rgba(26,86,219,0.08);
+            border-left: 2px solid var(--blue);
+            font-size: 15px;
+            color: var(--text);
+        }
+        .bp__action strong {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 0.18em;
+            color: var(--blue-soft);
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .bp__cta {
+            margin-top: 80px;
+            padding: 48px 32px;
+            text-align: center;
+            border: 1px solid var(--orange);
+            background: radial-gradient(ellipse at center, rgba(245,130,10,0.08) 0%, transparent 70%);
+        }
+        .bp__cta h2 { margin-top: 0; }
+        .bp__cta-actions {
+            margin-top: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .bp__back {
+            position: fixed;
+            top: 24px;
+            left: 24px;
+            z-index: 10;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 16px;
+            background: rgba(10,10,10,0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--line);
+            color: var(--text-mute);
+            font-size: 13px;
+            letter-spacing: 0.04em;
+            border-radius: 999px;
+            transition: color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+        }
+        .bp__back:hover { color: var(--orange); border-color: var(--orange); }
+
+        .bp__print {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 16px;
+            font-size: 13px;
+            color: var(--text-faint);
+            cursor: pointer;
+            background: none;
+            border: 0;
+            padding: 6px 0;
+            font-family: inherit;
+        }
+        .bp__print:hover { color: var(--orange); }
+
+        /* Print styles — clean, paper-friendly */
+        @media print {
+            html, body { background: #fff !important; color: #111 !important; }
+            .bp__back, .bp__print, .footer { display: none !important; }
+            .bp { padding: 0; max-width: 100%; }
+            .bp__cover { padding: 40px 0 30px; border-bottom: 2px solid #111; }
+            .bp__title { color: #111 !important; }
+            .bp__title em, .bp__kicker, .bp h2 em { color: #d97706 !important; }
+            .bp h2, .bp h3, .bp p strong { color: #111 !important; }
+            .bp p, .bp__pull, .bp__verse { color: #333 !important; }
+            .bp__principle { border: 1px solid #ddd; background: #fafafa; page-break-inside: avoid; }
+            .bp__action { background: #f3f6ff; }
+            .bp__cta { border-color: #d97706; background: #fff8ee; }
+            a { color: inherit !important; text-decoration: underline; }
+        }
+    </style>
+</head>
+<body>
+
+<a href="index.html" class="bp__back" aria-label="Back to home">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    Back
+</a>
+
+<article class="bp">
+
+    <header class="bp__cover">
+        <div class="bp__kicker">// THE STARTER BLUEPRINT &middot; V1</div>
+        <h1 class="bp__title">The Tie To Wealth <em>Blueprint</em></h1>
+        <p class="bp__subtitle">The biblical blueprint nobody gave you at the office.</p>
+        <div class="bp__byline">A Tie To Wealth document &middot; @TieToWealth</div>
+        <button class="bp__print" type="button" onclick="window.print()" aria-label="Print or save as PDF">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></svg>
+            Print or save as PDF
+        </button>
+    </header>
+
+    <h2>What this document is <em>(and isn't)</em></h2>
+    <p>This isn&rsquo;t a prosperity-gospel pep talk. It&rsquo;s not a get-rich-quick scheme dressed up in scripture. And it&rsquo;s not financial advice from someone who hasn&rsquo;t actually read the book they&rsquo;re quoting.</p>
+    <p>This is the framework. The compressed version of what we unpack across the channel &mdash; the three biblical principles that govern every wealth story in scripture, and the gap between what those principles actually say and what your office told you they meant.</p>
+
+    <p class="bp__pull">&ldquo;You were not born to stay in that system. The Bible proves it.&rdquo;</p>
+
+    <p>You can read this in 12 minutes. You can apply it for the rest of your life. And if you ever feel guilty for wanting more &mdash; this is your permission slip, signed in scripture.</p>
+
+    <!-- ============================================================ -->
+    <section class="bp__principle">
+        <p class="bp__principle-num">PRINCIPLE 01</p>
+        <h2>Wisdom is the asset. <em>Wealth is the byproduct.</em></h2>
+        <p class="bp__verse">&mdash; 1 Kings 3:11&ndash;13</p>
+
+        <p>When God appeared to Solomon and said <em>&ldquo;ask whatever you want,&rdquo;</em> Solomon didn&rsquo;t ask for money. He asked for wisdom. And then God gave him both &mdash; <strong>wisdom first, wealth second.</strong></p>
+
+        <p>The order matters. Most people inverted it: they chase money and hope wisdom shows up later. Solomon proved the inverse compounds harder. Wisdom is the asset that <em>generates</em> wealth. Wealth without wisdom is a temporary condition.</p>
+
+        <h3>What this means for you</h3>
+        <p>Stop optimizing for the next paycheck. Start optimizing for the next decision. The decisions you make in the next 12 months &mdash; what you read, who you listen to, what you stop doing &mdash; matter more than the salary you earn this year.</p>
+
+        <div class="bp__action">
+            <strong>This week's application</strong>
+            Pick one decision you&rsquo;ve been avoiding because you don&rsquo;t feel ready. Make it. Wisdom isn&rsquo;t a feeling. It&rsquo;s movement under pressure.
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="bp__principle">
+        <p class="bp__principle-num">PRINCIPLE 02</p>
+        <h2>God rewards the question <em>behind the question.</em></h2>
+        <p class="bp__verse">&mdash; 1 Kings 3:10</p>
+
+        <p>Scripture is precise: it says God was <strong>pleased</strong> that Solomon asked for wisdom. Not pleased that he prayed. Not pleased that he showed up. Pleased with what was underneath the request.</p>
+
+        <p>Most people ask God for outcomes &mdash; the raise, the deal, the breakthrough. Solomon asked for capacity. The thing that produces every future outcome.</p>
+
+        <h3>What this means for you</h3>
+        <p>Audit what you&rsquo;re actually praying for. If you removed the specific outcome, what&rsquo;s the question underneath? If you can&rsquo;t name it, you&rsquo;re asking for symptoms instead of structure.</p>
+
+        <div class="bp__action">
+            <strong>This week's application</strong>
+            Take your three biggest current asks &mdash; in prayer, in business, in your relationships. Behind each one, write the question behind the question. Pray that one instead.
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <section class="bp__principle">
+        <p class="bp__principle-num">PRINCIPLE 03</p>
+        <h2>Stewardship <em>unlocks scale.</em></h2>
+        <p class="bp__verse">&mdash; Luke 16:10 &middot; Genesis 41</p>
+
+        <p>Joseph wasn&rsquo;t handed Egypt. He was given a prison, then a household, then a dream interpretation, then a country &mdash; in that order. Each level was unlocked by what he did with the level below it.</p>
+
+        <p>The verse is brutal in its clarity: <em>&ldquo;Whoever can be trusted with very little can also be trusted with much.&rdquo;</em> Scale isn&rsquo;t a ceiling problem. It&rsquo;s a faithfulness problem.</p>
+
+        <h3>What this means for you</h3>
+        <p>If you can&rsquo;t manage your inbox, you can&rsquo;t manage employees. If you can&rsquo;t manage $1,000, you can&rsquo;t manage $1,000,000. The system you build today around what you have right now is the only thing that determines whether more shows up.</p>
+
+        <div class="bp__action">
+            <strong>This week's application</strong>
+            Find the smallest thing you&rsquo;re neglecting because it&rsquo;s &ldquo;beneath you.&rdquo; Do it with excellence for 30 days. That&rsquo;s the door.
+        </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <h2>The honest part</h2>
+    <p>Reading this changes nothing. Applying one principle for thirty days changes everything.</p>
+    <p>The pattern across Solomon, Joseph, Abraham, and Isaac is the same: God moved when they moved. Not before. The blueprint is real, but the blueprint waits for the builder.</p>
+
+    <p class="bp__pull">&ldquo;The verse you needed was always in the book. The book was always on your shelf. The decision was always yours.&rdquo;</p>
+
+    <h2>Where to go from here</h2>
+    <p>Each video on the channel takes one of these principles, picks a specific patriarch, and breaks down the verse-by-verse application of how it actually played out &mdash; and how it works for you. Watch them in order. Apply one principle a month.</p>
+    <p>You&rsquo;ll get the next video the day it drops, plus the breakdown the night before, when you&rsquo;re subscribed to the email list (which you already are if you&rsquo;re reading this).</p>
+
+    <!-- ============================================================ -->
+    <section class="bp__cta">
+        <p class="bp__principle-num" style="color: var(--orange);">// NEXT STEP</p>
+        <h2>Watch the channel. <em>Build the life.</em></h2>
+        <p>You&rsquo;re not the kind of person who reads a blueprint and shelves it. You&rsquo;re the kind of person who builds.</p>
+        <div class="bp__cta-actions">
+            <a href="https://www.youtube.com/@TieToWealth?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+                Subscribe on YouTube
+                <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="index.html" class="btn btn--ghost btn--lg">Back to the site</a>
+        </div>
+    </section>
+
+    <p style="margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-faint); letter-spacing: 0.04em; text-align: center;">
+        &copy; <span id="year"></span> Tie To Wealth &middot; The biblical blueprint nobody gave you at the office. <br/>
+        Brand inquiries: <a href="mailto:tietowealth@gmail.com" style="color: var(--orange);">tietowealth@gmail.com</a>
+    </p>
+
+</article>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
