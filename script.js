@@ -104,7 +104,7 @@
     // To enable: replace YT_CHANNEL_ID below with your channel ID (starts with "UC").
     // Find it: YouTube Studio → Settings → Channel → Advanced settings → Channel ID.
     // Until set, the page falls back to the hardcoded video cards above.
-    var YT_CHANNEL_ID = '';      // e.g. 'UCxxxxxxxxxxxxxxxxxxxxxx'
+    var YT_CHANNEL_ID = 'UCweMwz8O4xPfrILSFT_LBkw';
     var YT_VIDEO_COUNT = 6;      // how many of your latest videos to display
 
     function extractVideoId(item) {
