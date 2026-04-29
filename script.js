@@ -167,7 +167,7 @@
     function loadLatestVideos() {
         if (!YT_CHANNEL_ID || !/^UC[\w-]{20,}/.test(YT_CHANNEL_ID)) return;
         var feedUrl = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + encodeURIComponent(YT_CHANNEL_ID);
-        var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feedUrl) + '&count=' + YT_VIDEO_COUNT;
+        var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feedUrl);
         fetch(apiUrl)
             .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
             .then(function (data) {
