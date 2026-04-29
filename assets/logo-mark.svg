@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tie To Wealth">
+    <!-- Top crossbar — the "shoulders" of the T (amber orange) -->
+    <rect x="6" y="10" width="52" height="10" fill="#F5820A"/>
+
+    <!-- Tie knot (deeper royal blue for depth) -->
+    <path d="M25 20 L39 20 L37 30 L27 30 Z" fill="#1245A8"/>
+
+    <!-- Tie body — tapered, asymmetrical (loosened) -->
+    <path d="M27 30 L37 30 L35.5 50 L32 58 L28.5 50 Z" fill="#1A56DB"/>
+
+    <!-- Knot horizontal stripe (orange accent — echoes brand bar) -->
+    <rect x="26" y="23" width="12" height="2" fill="#F5820A" opacity="0.85"/>
+</svg>

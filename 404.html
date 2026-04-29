@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <meta name="robots" content="noindex" />
+
+    <title>404 — That blueprint isn't here · Tie To Wealth</title>
+    <meta name="description" content="The page you were looking for isn't here. The blueprint, however, still is." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+    <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="Tie To Wealth home">
+            <svg class="nav__logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+                <rect x="6" y="10" width="52" height="10" fill="#F5820A"/>
+                <path d="M25 20 L39 20 L37 30 L27 30 Z" fill="#1245A8"/>
+                <path d="M27 30 L37 30 L35.5 50 L32 58 L28.5 50 Z" fill="#1A56DB"/>
+                <rect x="26" y="23" width="12" height="2" fill="#F5820A" opacity="0.85"/>
+            </svg>
+            <span class="nav__logo-text">TIE TO <em>WEALTH</em></span>
+        </a>
+
+        <a href="https://www.youtube.com/@TieToWealth?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn--primary nav__cta">
+            Subscribe
+            <svg class="btn__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+    </div>
+</header>
+
+<main class="error">
+    <div class="brand-bar" aria-hidden="true"></div>
+    <div class="container error__inner">
+
+        <div class="error__code" aria-hidden="true">
+            <span>4</span><span class="error__code-mid">0</span><span>4</span>
+        </div>
+
+        <span class="section-head__kicker">// PAGE NOT FOUND</span>
+
+        <h1 class="error__title">
+            That blueprint <em>isn&rsquo;t here.</em>
+        </h1>
+
+        <p class="error__lede">
+            The page you were looking for either moved, was renamed, or never existed in the first place. The blueprint &mdash; the real one &mdash; is still waiting where it always has been.
+        </p>
+
+        <div class="error__ctas">
+            <a href="index.html" class="btn btn--primary btn--lg">
+                Take me home
+                <svg class="btn__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="index.html#videos" class="btn btn--ghost btn--lg">Watch the videos</a>
+        </div>
+
+        <blockquote class="error__quote">
+            &ldquo;The verse you were looking for is in another chapter.&rdquo;
+        </blockquote>
+
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <svg class="nav__logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+                <rect x="6" y="10" width="52" height="10" fill="#F5820A"/>
+                <path d="M25 20 L39 20 L37 30 L27 30 Z" fill="#1245A8"/>
+                <path d="M27 30 L37 30 L35.5 50 L32 58 L28.5 50 Z" fill="#1A56DB"/>
+                <rect x="26" y="23" width="12" height="2" fill="#F5820A" opacity="0.85"/>
+            </svg>
+            <span class="footer__brand-text">TIE TO <em>WEALTH</em></span>
+        </div>
+        <div class="footer__meta">
+            <span>&copy; <span id="year"></span> Tie To Wealth</span>
+            <span class="footer__meta-divider" aria-hidden="true">/</span>
+            <span>Built for those built for more.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
