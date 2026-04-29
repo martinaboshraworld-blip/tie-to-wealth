@@ -1,6 +1,10 @@
 # Tie To Wealth — One-page Website
 
-Static one-page site for the **Tie To Wealth** YouTube channel. Pure HTML / CSS / vanilla JS — no build step, no dependencies. Designed to be hosted free on **GitHub Pages**.
+**Live site:** [martinaboshraworld-blip.github.io/tie-to-wealth](https://martinaboshraworld-blip.github.io/tie-to-wealth/)
+**Repo:** [github.com/martinaboshraworld-blip/tie-to-wealth](https://github.com/martinaboshraworld-blip/tie-to-wealth)
+**YouTube channel:** [@TieToWealth](https://www.youtube.com/@TieToWealth)
+
+Static one-page site for the **Tie To Wealth** YouTube channel. Pure HTML / CSS / vanilla JS — no build step, no dependencies. Hosted free on **GitHub Pages**.
 
 ---
 
